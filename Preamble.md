@@ -15,6 +15,6 @@ With 4 Active Contributors :
 [Thuutin](https://github.com/thuutin),
 [Knoe1](https://github.com/knone1),
 [AnwariJr](https://github.com/AnwariJr),
-[tank0412](https://github.com/tank0412),
+[tank0412](https://github.com/tank0412)
 
 * Wiki Still Needs More Citation and Improvements
