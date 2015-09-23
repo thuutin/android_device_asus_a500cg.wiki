@@ -8,7 +8,7 @@ The head of this project is :
 [Tran Huu Tin](https://medium.com/@tranhuutin),
 
 Current Release Is : 
-Beta Version: 2.0
+Beta Version: 2.0 , Still Unofficial
 
 Currently Has 19 Members 
 With 4 Active Contributors : 
