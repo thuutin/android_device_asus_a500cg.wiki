@@ -1,6 +1,3 @@
-Welcome to the CyanogenMod 12.1 Nightly For Zenfone 5 !
-
-Preamble :
 This project was started at :___________________
 And Still At Development Stage Until Now.
 
