@@ -3,7 +3,7 @@ This project was started at :___________________
 And Still At Development Stage Until Now.
 
 The head of this project is : 
-shakalaka 
+[shakalaka](https://github.com/shakalaca) 
 [Edwin Adato](https://www.facebook.com/edwin.adato1989) 
 [Tran Huu Tin](https://medium.com/@tranhuutin)
 
