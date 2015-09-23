@@ -6,7 +6,7 @@
 * Memory showing always full (can't install some apps)
 * Network doesn't work if you activated airplane mode (you need reboot the phone)
 
-Add in the build.prop this strings:
+- Add in the build.prop this strings:
 `ro.dalvik.vm.isa.arm=x86`
 `ro.enable.native.bridge.exec=1`
 `to fix memory full`
