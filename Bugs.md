@@ -1,6 +1,6 @@
 ![Bugs ](http://s9.postimg.org/dy4poqs0v/BUGS.png)
 
-- Currently We Have These Bugs On Our Rom But , We Re Working On It , So Our Rom Could Be Bug Less : 
+- Currently We Have These Bugs On Our Rom But , We Re Working On It , So Our Rom Could Be Bug Less Or Even Bug Free : 
 
 * GPS works incorrect
 * Memory showing always full (can't install some apps)
