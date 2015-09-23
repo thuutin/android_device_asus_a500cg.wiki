@@ -8,4 +8,3 @@
 * In August 2015 Knone released his own CM12.1 build using Tran Huu Tins sources. But it has a big battery drain.
 * In the end of August 2015 quanganh2627 released bootable Resurrection Remix v5.5.5 rom using Tran Huu Tin sources.
 
-* Still Needs More Citation And Improvements
