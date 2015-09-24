@@ -1,6 +1,5 @@
 # **Conclusion**
-This project was started at :______________,
-And Still At Development Stage Until Now.
+This project is Still At Development Stage Until Now.
 
 The head of this project is : 
 [shakalaka](https://github.com/shakalaca),
